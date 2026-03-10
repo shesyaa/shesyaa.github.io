@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syayuniques - Fashion & Accessories</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        .cart-badge { position: absolute; top: -8px; right: -8px; background: #ef4444; color: white; border-radius: 50%; padding: 2px 6px; font-size: 10px; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773117785_5a2f17af.png" alt="Logo Syayuniques" class="h-10 w-10 object-contain rounded-full border">
+                <h1 class="text-xl font-bold text-pink-600">Syayuniques</h1>
+            </div>
+            <nav class="hidden md:flex gap-6 font-medium">
+                <a href="#home" class="hover:text-pink-600 transition">Beranda</a>
+                <a href="#katalog" class="hover:text-pink-600 transition">Katalog</a>
+                <a href="#produk" class="hover:text-pink-600 transition">Produk</a>
+            </nav>
+            <div class="relative cursor-pointer" onclick="toggleCart()">
+                <i class="fas fa-shopping-cart text-2xl text-gray-600"></i>
+                <span id="cart-count" class="cart-badge">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner -->
+    <section id="home" class="relative h-[400px] md:h-[500px] overflow-hidden">
+        <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773117793_45ca9232.png" alt="Banner Syayuniques" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/30 flex items-center justify-center text-center px-4">
+            <div class="text-white">
+                <h2 class="text-4xl md:text-6xl font-bold mb-4">Elegansi dalam Setiap Detail</h2>
+                <p class="text-lg md:text-xl mb-6">Temukan koleksi Fashion & Aksesoris terbaik hanya di Syayuniques</p>
+                <a href="#produk" class="bg-pink-600 hover:bg-pink-700 text-white px-8 py-3 rounded-full font-semibold transition">Belanja Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kategori & Katalog -->
+    <section id="katalog" class="py-16 container mx-auto px-4">
+        <div class="text-center mb-12">
+            <h3 class="text-3xl font-bold mb-2">Kategori & Katalog</h3>
+            <div class="w-20 h-1 bg-pink-600 mx-auto"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Aksesoris -->
+            <div class="group relative overflow-hidden rounded-2xl shadow-lg">
+                <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773116997_48de6a41.jpg" alt="Katalog Aksesoris" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+                    <h4 class="text-2xl font-bold text-white">Aksesoris & Perhiasan</h4>
+                </div>
+            </div>
+            <!-- Pakaian -->
+            <div class="group relative overflow-hidden rounded-2xl shadow-lg">
+                <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773116983_15de1996.jpg" alt="Katalog Pakaian" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+                    <h4 class="text-2xl font-bold text-white">Pakaian Fashion</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daftar Produk -->
+    <section id="produk" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold mb-2">Koleksi Produk</h3>
+                <p class="text-gray-500">Pilihan produk berkualitas tinggi untuk Anda</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8" id="product-list">
+                <!-- Produk 1: Emas -->
+                <div class="bg-white border rounded-xl overflow-hidden hover:shadow-xl transition">
+                    <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773117670_7b32318a.jpg" alt="Produk Emas" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <span class="text-xs font-bold text-pink-600 uppercase">Aksesoris</span>
+                        <h5 class="font-bold text-lg mt-1">Emas (Fine Gold)</h5>
+                        <p class="text-gray-600 font-semibold mb-4">Rp 2.982.000 <small class="/gram">/gr</small></p>
+                        <button onclick="addToCart('Emas Fine Gold', 2982000)" class="w-full bg-gray-800 text-white py-2 rounded hover:bg-black transition">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Produk 2: Atasan -->
+                <div class="bg-white border rounded-xl overflow-hidden hover:shadow-xl transition">
+                    <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773116959_f56c4fa9.jpg" alt="Atasan Katun" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <span class="text-xs font-bold text-pink-600 uppercase">Pakaian</span>
+                        <h5 class="font-bold text-lg mt-1">Atasan Katun Premium</h5>
+                        <p class="text-gray-600 font-semibold mb-4">Rp 90.000</p>
+                        <button onclick="addToCart('Atasan Katun Premium', 90000)" class="w-full bg-gray-800 text-white py-2 rounded hover:bg-black transition">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Produk 3: Bawahan -->
+                <div class="bg-white border rounded-xl overflow-hidden hover:shadow-xl transition">
+                    <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773116936_2f12eadd.jpg" alt="Bawahan Katun" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <span class="text-xs font-bold text-pink-600 uppercase">Pakaian</span>
+                        <h5 class="font-bold text-lg mt-1">Bawahan Rayon Premium</h5>
+                        <p class="text-gray-600 font-semibold mb-4">Rp 80.000</p>
+                        <button onclick="addToCart('Bawahan Rayon Premium', 80000)" class="w-full bg-gray-800 text-white py-2 rounded hover:bg-black transition">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+
+                <!-- Produk 4: Dress -->
+                <div class="bg-white border rounded-xl overflow-hidden hover:shadow-xl transition">
+                    <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773116781_de1eeebb.jpg" alt="Dress Premium" class="w-full h-64 object-cover">
+                    <div class="p-4">
+                        <span class="text-xs font-bold text-pink-600 uppercase">Pakaian</span>
+                        <h5 class="font-bold text-lg mt-1">Dress Katun Premium</h5>
+                        <p class="text-gray-600 font-semibold mb-4">Rp 100.000</p>
+                        <button onclick="addToCart('Dress Katun Premium', 100000)" class="w-full bg-gray-800 text-white py-2 rounded hover:bg-black transition">Tambah ke Keranjang</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div>
+                    <h6 class="text-xl font-bold mb-4 text-pink-500">Syayuniques</h6>
+                    <p class="text-gray-400 mb-4">Destinasi fashion terpercaya untuk gaya hidup yang unik dan elegan.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-white hover:text-pink-500"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-pink-500"><i class="fab fa-whatsapp text-xl"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h6 class="text-lg font-bold mb-4">Hubungi Kami</h6>
+                    <ul class="text-gray-400 space-y-2 text-sm">
+                        <li><i class="fas fa-user mr-2"></i> Pemilik: Shesya Ayunda Azarah</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> Jl. Insan Mulya No. 32, Jakarta Selatan</li>
+                        <li><i class="fas fa-envelope mr-2"></i> zaraayunda5@gmail.com</li>
+                        <li><i class="fas fa-globe mr-2"></i> <a href="https://shesyaa.github.io/" class="hover:underline">shesyaa.github.io</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h6 class="text-lg font-bold mb-4">Pembayaran & Pengiriman</h6>
+                    <p class="text-gray-400 text-sm">Kami melayani transaksi aman via WhatsApp dan pengiriman ke seluruh Indonesia.</p>
+                </div>
+            </div>
+            <hr class="my-8 border-gray-800">
+            <p class="text-center text-gray-500 text-xs">&copy; 2024 Syayuniques by Shesya Ayunda Azarah. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Keranjang Modal (Slide Out) -->
+    <div id="cart-modal" class="fixed inset-0 bg-black/50 z-[100] hidden transition-opacity">
+        <div class="absolute right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl p-6 flex flex-col">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold">Keranjang Belanja</h2>
+                <button onclick="toggleCart()" class="text-gray-500 hover:text-black text-2xl">&times;</button>
+            </div>
+            <div id="cart-items" class="flex-grow overflow-y-auto space-y-4">
+                <!-- Items will appear here -->
+                <p class="text-center text-gray-400 py-10">Keranjang masih kosong.</p>
+            </div>
+            <div class="border-t pt-4 mt-4">
+                <div class="flex justify-between text-xl font-bold mb-6">
+                    <span>Total</span>
+                    <span id="cart-total">Rp 0</span>
+                </div>
+                <button onclick="checkout()" class="w-full bg-green-600 text-white py-3 rounded-lg font-bold hover:bg-green-700 transition flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp"></i> Checkout via WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let cart = [];
+
+        function addToCart(name, price) {
+            const existing = cart.find(item => item.name === name);
+            if (existing) {
+                existing.quantity += 1;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            updateCartUI();
+            showAddedMessage();
+        }
+
+        function updateCartUI() {
+            const cartItems = document.getElementById('cart-items');
+            const cartCount = document.getElementById('cart-count');
+            const cartTotal = document.getElementById('cart-total');
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p class="text-center text-gray-400 py-10">Keranjang masih kosong.</p>';
+                cartCount.innerText = '0';
+                cartTotal.innerText = 'Rp 0';
+                return;
+            }
+
+            let total = 0;
+            let count = 0;
+            cartItems.innerHTML = cart.map((item, index) => {
+                total += item.price * item.quantity;
+                count += item.quantity;
+                return `
+                    <div class="flex justify-between items-center border-b pb-2">
+                        <div>
+                            <p class="font-semibold">${item.name}</p>
+                            <p class="text-sm text-gray-500">${item.quantity} x Rp ${item.price.toLocaleString()}</p>
+                        </div>
+                        <button onclick="removeFromCart(${index})" class="text-red-500 hover:text-red-700"><i class="fas fa-trash"></i></button>
+                    </div>
+                `;
+            }).join('');
+
+            cartCount.innerText = count;
+            cartTotal.innerText = 'Rp ' + total.toLocaleString();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            updateCartUI();
+        }
+
+        function toggleCart() {
+            const modal = document.getElementById('cart-modal');
+            modal.classList.toggle('hidden');
+        }
+
+        function checkout() {
+            if (cart.length === 0) return alert("Keranjang kosong!");
+            
+            const phoneNumber = "6287879547362";
+            let message = "*Halo Syayuniques! Saya ingin memesan:*%0A%0A";
+            let total = 0;
+            
+            cart.forEach(item => {
+                message += `- ${item.name} (${item.quantity}x) = Rp ${(item.price * item.quantity).toLocaleString()}%0A`;
+                total += item.price * item.quantity;
+            });
+            
+            message += `%0A*Total Akhir: Rp ${total.toLocaleString()}*%0A%0AMohon diproses ya kak.`;
+            window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
+        }
+
+        function showAddedMessage() {
+            // Simple visual feedback instead of alert
+            const btn = event.target;
+            const originalText = btn.innerText;
+            btn.innerText = "Berhasil Ditambah!";
+            btn.classList.replace('bg-gray-800', 'bg-green-600');
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.classList.replace('bg-green-600', 'bg-gray-800');
+            }, 1000);
+        }
+    </script>
+</body>
+</html>
