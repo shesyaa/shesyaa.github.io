@@ -10,83 +10,83 @@
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
         body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
         .glass { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
-        .section-padding { padding-top: 5rem; padding-bottom: 5rem; }
-        .card-hover:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        .gradient-bg { background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%); }
     </style>
 </head>
 <body class="bg-gray-50 text-gray-800">
 
-    <!-- Navbar -->
+    <!-- Navigation -->
     <nav class="fixed w-full z-50 glass border-b border-gray-200">
-        <div class="max-w-6xl mx-auto px-4">
-            <div class="flex justify-between items-center h-16">
-                <span class="text-xl font-bold text-blue-600">SA.</span>
-                <div class="hidden md:flex space-x-8">
-                    <a href="#home" class="hover:text-blue-600 font-medium">Beranda</a>
-                    <a href="#about" class="hover:text-blue-600 font-medium">Tentang</a>
-                    <a href="#education" class="hover:text-blue-600 font-medium">Pendidikan</a>
-                    <a href="#skills" class="hover:text-blue-600 font-medium">Keahlian</a>
-                    <a href="#testimonials" class="hover:text-blue-600 font-medium">Testimoni</a>
-                </div>
-                <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-700 transition">Kontak</a>
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <span class="text-xl font-bold text-blue-600">SA.</span>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">Beranda</a>
+                <a href="#about" class="hover:text-blue-600 transition">Tentang</a>
+                <a href="#education" class="hover:text-blue-600 transition">Pendidikan</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Keahlian</a>
+                <a href="#contact" class="hover:text-blue-600 transition">Kontak</a>
             </div>
+            <button class="md:hidden text-2xl" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="min-h-screen flex items-center pt-20 bg-gradient-to-br from-blue-50 to-white">
-        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
-            <div class="order-2 md:order-1">
-                <h2 class="text-blue-600 font-bold tracking-widest uppercase text-sm mb-4">Selamat Datang</h2>
-                <h1 class="text-5xl md:text-6xl font-extrabold mb-6 leading-tight">Halo, Saya <br><span class="text-blue-600">Shesya Ayunda Azarah</span></h1>
-                <p class="text-lg text-gray-600 mb-8 leading-relaxed">
-                    Lulusan SMK Manajemen Perkantoran yang kompeten dalam mengoperasikan Microsoft Office dan administrasi perkantoran modern.
-                </p>
-                <div class="flex space-x-4">
-                    <a href="#contact" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold shadow-lg hover:bg-blue-700 transition">Hubungi Saya</a>
-                    <a href="#about" class="border border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">Tentang Diri</a>
-                </div>
+    <section id="home" class="pt-32 pb-20 px-4 gradient-bg">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="relative inline-block mb-8">
+                <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773116152_d6dca37e.jpg" 
+                     alt="Shesya Ayunda Azarah" 
+                     class="w-48 h-48 rounded-full object-cover border-4 border-white shadow-xl mx-auto"
+                     onerror="this.src='https://via.placeholder.com/200?text=Profile+Foto'">
+                <div class="absolute bottom-2 right-2 bg-green-500 w-6 h-6 rounded-full border-4 border-white"></div>
             </div>
-            <div class="order-1 md:order-2 flex justify-center">
-                <div class="relative w-64 h-80 md:w-80 md:h-[450px] overflow-hidden rounded-2xl shadow-2xl border-8 border-white">
-                    <img src="1000180618.jpg" alt="Shesya Ayunda Azarah" class="w-full h-full object-cover" onerror="this.src='https://via.placeholder.com/400x500?text=Shesya+Ayunda+Azarah'">
-                </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Shesya Ayunda Azarah</h1>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                Lulusan SMK Manajemen Perkantoran yang ahli dalam mengoperasikan Microsoft Office dan administrasi perkantoran.
+            </p>
+            <div class="flex justify-center space-x-4">
+                <a href="#contact" class="bg-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-blue-700 transition shadow-lg">Hubungi Saya</a>
+                <a href="#about" class="bg-white text-gray-800 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition shadow-md border border-gray-200">Pelajari Lebih Lanjut</a>
             </div>
         </div>
     </section>
 
     <!-- About Section -->
-    <section id="about" class="section-padding bg-white">
-        <div class="max-w-4xl mx-auto px-4">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold mb-4">Tentang Diri</h2>
-                <div class="h-1 w-20 bg-blue-600 mx-auto"></div>
-            </div>
-            <div class="grid md:grid-cols-2 gap-8 items-center">
-                <div class="bg-blue-50 p-8 rounded-2xl">
-                    <p class="text-gray-700 leading-relaxed mb-4">
-                        Saya kelahiran tahun 2007 dengan semangat belajar yang tinggi. Saya memiliki pengalaman praktis di dunia kerja yang membentuk karakter profesional saya sejak dini.
+    <section id="about" class="py-20 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Tentang Diri</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-lg leading-relaxed mb-6">
+                        Halo! Saya Shesya, kelahiran tahun 2007. Saya adalah individu yang disiplin dan berorientasi pada detail, terutama dalam tugas-tugas administratif.
                     </p>
-                    <div class="flex items-center space-x-4 mb-2">
-                        <i class="fas fa-calendar-alt text-blue-600 w-5"></i>
-                        <span>Lahir: 2007</span>
-                    </div>
-                    <div class="flex items-center space-x-4">
-                        <i class="fas fa-briefcase text-blue-600 w-5"></i>
-                        <span>Status: Fresh Graduate / Pelajar</span>
+                    <div class="bg-blue-50 p-6 rounded-2xl border-l-4 border-blue-600">
+                        <h3 class="font-bold text-blue-800 mb-2">Pengalaman PKL (3 Bulan)</h3>
+                        <p class="text-gray-700 font-medium">P3DW Wilayah 2 Indramayu</p>
+                        <ul class="mt-2 space-y-2 text-sm text-gray-600">
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Bertugas sebagai Resepsionis profesional.</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Mengelola sistem Arsip dokumen kantor.</li>
+                        </ul>
                     </div>
                 </div>
-                <div>
-                    <h3 class="text-xl font-bold mb-4">Pengalaman PKL (3 Bulan)</h3>
-                    <div class="border-l-4 border-blue-600 pl-4 py-2">
-                        <h4 class="font-bold">P3DW Wilayah 2 Indramayu</h4>
-                        <p class="text-sm text-blue-600 font-semibold mb-2">Resepsionis & Bagian Arsip</p>
-                        <p class="text-gray-600 text-sm">Bertanggung jawab dalam melayani tamu dengan ramah, mengelola administrasi surat masuk/keluar, serta melakukan pengarsipan dokumen secara sistematis.</p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-gray-50 p-6 rounded-xl text-center shadow-sm">
+                        <div class="text-3xl font-bold text-blue-600 mb-1">2007</div>
+                        <div class="text-xs uppercase text-gray-500">Tahun Lahir</div>
                     </div>
-                    <div class="mt-6">
-                        <span class="inline-block bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
-                            <i class="fas fa-certificate mr-1"></i> Sertifikat PKL Tersedia
-                        </span>
+                    <div class="bg-gray-50 p-6 rounded-xl text-center shadow-sm">
+                        <div class="text-3xl font-bold text-blue-600 mb-1">3 Bln</div>
+                        <div class="text-xs uppercase text-gray-500">Magang</div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl text-center shadow-sm">
+                        <div class="text-3xl font-bold text-blue-600 mb-1">MS</div>
+                        <div class="text-xs uppercase text-gray-500">Office Expert</div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-xl text-center shadow-sm">
+                        <div class="text-3xl font-bold text-blue-600 mb-1">SMK</div>
+                        <div class="text-xs uppercase text-gray-500">Manajemen</div>
                     </div>
                 </div>
             </div>
@@ -94,150 +94,213 @@
     </section>
 
     <!-- Education Section -->
-    <section id="education" class="section-padding bg-gray-50">
-        <div class="max-w-4xl mx-auto px-4">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold mb-4">Riwayat Pendidikan</h2>
-                <div class="h-1 w-20 bg-blue-600 mx-auto"></div>
-            </div>
-            <div class="space-y-6">
+    <section id="education" class="py-20 px-4 bg-gray-50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Riwayat Pendidikan</h2>
+            <div class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-gray-300 before:to-transparent">
+                
                 <!-- SMK -->
-                <div class="bg-white p-6 rounded-xl shadow-sm flex items-start space-x-4 card-hover">
-                    <div class="bg-blue-100 p-3 rounded-lg text-blue-600"><i class="fas fa-school text-xl"></i></div>
-                    <div>
-                        <h4 class="text-lg font-bold">SMK Al-Irsyad Al-Islamiyah</h4>
-                        <p class="text-gray-600 text-sm">2023 - 2026</p>
-                        <p class="text-blue-600 text-sm font-medium mt-1">Manajemen Perkantoran</p>
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-blue-600 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i class="fas fa-school text-xs"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[45%] p-6 rounded-xl border border-gray-200 bg-white shadow-sm">
+                        <time class="font-bold text-blue-600">2023 - 2026</time>
+                        <div class="text-lg font-bold mt-1">SMK Al-Irsyad Al-Islamiyah</div>
+                        <p class="text-gray-500">Siswa Manajemen Perkantoran</p>
                     </div>
                 </div>
-                <!-- SMP/Ponpes -->
-                <div class="bg-white p-6 rounded-xl shadow-sm flex items-start space-x-4 card-hover">
-                    <div class="bg-blue-100 p-3 rounded-lg text-blue-600"><i class="fas fa-mosque text-xl"></i></div>
-                    <div>
-                        <h4 class="text-lg font-bold">PONPES Darussalam Al-Qur'ani</h4>
-                        <p class="text-gray-600 text-sm">2020 - 2023</p>
+
+                <!-- Ponpes -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-blue-600 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i class="fas fa-mosque text-xs"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[45%] p-6 rounded-xl border border-gray-200 bg-white shadow-sm">
+                        <time class="font-bold text-blue-600">2020 - 2023</time>
+                        <div class="text-lg font-bold mt-1">PONPES Darussalam Al-Qur'ani</div>
+                        <p class="text-gray-500">Pendidikan Menengah Pertama</p>
                     </div>
                 </div>
+
                 <!-- SD -->
-                <div class="bg-white p-6 rounded-xl shadow-sm flex items-start space-x-4 card-hover">
-                    <div class="bg-blue-100 p-3 rounded-lg text-blue-600"><i class="fas fa-graduation-cap text-xl"></i></div>
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-blue-600 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i class="fas fa-graduation-cap text-xs"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[45%] p-6 rounded-xl border border-gray-200 bg-white shadow-sm">
+                        <time class="font-bold text-blue-600">2014 - 2020</time>
+                        <div class="text-lg font-bold mt-1">SDN 1 Anjatan Baru</div>
+                        <p class="text-gray-500">Pendidikan Dasar</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Certificates -->
+    <section id="skills" class="py-20 px-4 bg-white">
+        <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-bold mb-8">Keahlian</h2>
+                <div class="space-y-6">
                     <div>
-                        <h4 class="text-lg font-bold">SDN 1 Anjatan Baru</h4>
-                        <p class="text-gray-600 text-sm">2014 - 2020</p>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-semibold text-gray-700">Microsoft Office</span>
+                            <span class="text-blue-600">95%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-blue-600 h-2.5 rounded-full" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-semibold text-gray-700">Komunikasi Verbal</span>
+                            <span class="text-blue-600">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-blue-600 h-2.5 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-semibold text-gray-700">Komunikasi Non-Verbal</span>
+                            <span class="text-blue-600">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-blue-600 h-2.5 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold mb-8">Sertifikasi</h2>
+                <div class="bg-gray-50 p-6 rounded-2xl border border-dashed border-gray-300 flex items-center">
+                    <div class="bg-blue-100 p-4 rounded-xl text-blue-600 mr-4">
+                        <i class="fas fa-certificate text-2xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold">Sertifikat PKL</h3>
+                        <p class="text-sm text-gray-500">P3DW Wilayah 2 Indramayu</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section-padding bg-white">
-        <div class="max-w-4xl mx-auto px-4 text-center">
-            <h2 class="text-3xl font-bold mb-4">Keahlian</h2>
-            <div class="h-1 w-20 bg-blue-600 mx-auto mb-12"></div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div class="p-8 bg-blue-50 rounded-2xl">
-                    <i class="fas fa-laptop-code text-4xl text-blue-600 mb-4"></i>
-                    <h3 class="text-xl font-bold mb-2">Administrasi Digital</h3>
-                    <p class="text-gray-600">Mahir dalam mengoperasikan Microsoft Office (Word, Excel, PowerPoint) untuk kebutuhan perkantoran.</p>
+    <!-- Testimonials -->
+    <section class="py-20 px-4 bg-gray-50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Testimonial & Komentar</h2>
+            
+            <!-- Comment Form -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 mb-12">
+                <h3 class="font-bold mb-4">Tinggalkan Pesan</h3>
+                <div class="grid md:grid-cols-2 gap-4 mb-4">
+                    <input type="text" id="guestName" placeholder="Nama Anda (Kosongkan untuk 'Guest')" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-500 transition">
                 </div>
-                <div class="p-8 bg-blue-50 rounded-2xl">
-                    <i class="fas fa-comments text-4xl text-blue-600 mb-4"></i>
-                    <h3 class="text-xl font-bold mb-2">Komunikasi</h3>
-                    <p class="text-gray-600">Mampu berkomunikasi dengan baik secara verbal maupun non-verbal, terutama dalam pelayanan publik.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="section-padding bg-gray-50">
-        <div class="max-w-4xl mx-auto px-4">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl font-bold mb-4">Testimonial</h2>
-                <p class="text-gray-600">Apa kata mereka tentang saya?</p>
-                <div class="h-1 w-20 bg-blue-600 mx-auto mt-4"></div>
+                <textarea id="guestMessage" placeholder="Tuliskan komentar atau testimonial Anda..." rows="3" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-500 transition mb-4"></textarea>
+                <button onclick="addComment()" class="bg-blue-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-blue-700 transition">Kirim Pesan</button>
             </div>
 
-            <!-- List Testimoni -->
-            <div id="testimonialList" class="space-y-4 mb-10">
-                <div class="bg-white p-6 rounded-xl shadow-sm italic text-gray-700">
-                    <p>"Shesya sangat rajin dan teliti saat membantu pengarsipan di kantor kami."</p>
-                    <p class="mt-4 not-italic font-bold text-blue-600 text-sm">- Staff P3DW Indramayu</p>
-                </div>
-            </div>
-
-            <!-- Form Testimoni -->
-            <div class="bg-white p-8 rounded-2xl shadow-md border border-gray-100">
-                <h3 class="text-xl font-bold mb-6">Berikan Komentar</h3>
-                <div class="space-y-4">
-                    <div>
-                        <label class="block text-sm font-medium mb-1">Nama (atau ketik 'Guest')</label>
-                        <input type="text" id="guestName" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Nama Anda...">
+            <!-- Comment List -->
+            <div id="commentList" class="space-y-4">
+                <!-- Example Comment -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                    <div class="flex items-center mb-2">
+                        <div class="w-10 h-10 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center font-bold mr-3">A</div>
+                        <div>
+                            <div class="font-bold">Admin Portofolio</div>
+                            <div class="text-xs text-gray-400">Selamat datang di portofolio saya!</div>
+                        </div>
                     </div>
-                    <div>
-                        <label class="block text-sm font-medium mb-1">Pesan</label>
-                        <textarea id="guestMessage" rows="3" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Tulis testimoni Anda..."></textarea>
-                    </div>
-                    <button onclick="addTestimonial()" class="w-full bg-blue-600 text-white py-3 rounded-lg font-bold hover:bg-blue-700 transition">Kirim Komentar</button>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="section-padding bg-blue-600 text-white">
-        <div class="max-w-4xl mx-auto px-4 text-center">
-            <h2 class="text-3xl font-bold mb-8">Mari Berhubungan</h2>
-            <p class="text-blue-100 mb-10 text-lg">Saya terbuka untuk peluang kerja maupun kolaborasi di bidang manajemen perkantoran.</p>
-            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
-                <a href="mailto:Zaraayunda5@gmail.com" class="flex items-center space-x-3 bg-white text-blue-600 px-6 py-4 rounded-xl font-bold hover:bg-blue-50 transition">
-                    <i class="fas fa-envelope text-xl"></i>
-                    <span>Zaraayunda5@gmail.com</span>
-                </a>
-                <div class="flex space-x-4">
-                    <a href="#" class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center hover:bg-blue-400 transition"><i class="fab fa-instagram text-xl"></i></a>
-                    <a href="#" class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center hover:bg-blue-400 transition"><i class="fab fa-linkedin text-xl"></i></a>
-                </div>
+    <section id="contact" class="py-20 px-4 bg-blue-600 text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8">Mari Terhubung</h2>
+            <p class="text-xl mb-12 opacity-90">Saya terbuka untuk peluang kerja baru dan kolaborasi di bidang administrasi.</p>
+            <div class="inline-flex items-center space-x-3 bg-white text-blue-600 px-8 py-4 rounded-full font-bold shadow-xl hover:scale-105 transition-transform cursor-pointer" onclick="copyEmail()">
+                <i class="fas fa-envelope"></i>
+                <span id="emailText">Zaraayunda5@gmail.com</span>
             </div>
+            <div id="copyNotice" class="mt-4 text-sm opacity-0 transition-opacity">Email berhasil disalin ke clipboard!</div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="py-8 bg-gray-900 text-gray-500 text-center text-sm">
-        <p>&copy; 2024 Shesya Ayunda Azarah. All rights reserved.</p>
+    <footer class="py-8 bg-gray-900 text-gray-400 text-center text-sm px-4">
+        <p>© 2024 Shesya Ayunda Azarah. All rights reserved.</p>
+        <p class="mt-2 italic">Dibuat untuk keperluan profesional.</p>
     </footer>
 
     <script>
-        function addTestimonial() {
-            const name = document.getElementById('guestName').value || 'Guest';
-            const message = document.getElementById('guestMessage').value;
-            const list = document.getElementById('testimonialList');
+        // Menu Toggle
+        const menuBtn = document.getElementById('menuBtn');
+        menuBtn.onclick = () => {
+            // Mobile menu logic could be added here
+            alert("Navigasi mobile diaktifkan.");
+        };
 
-            if (message.trim() === "") {
-                alert("Harap isi pesan testimoni.");
+        // Copy Email Function
+        function copyEmail() {
+            const email = "Zaraayunda5@gmail.com";
+            const dummy = document.createElement("textarea");
+            document.body.appendChild(dummy);
+            dummy.value = email;
+            dummy.select();
+            document.execCommand("copy");
+            document.body.removeChild(dummy);
+            
+            const notice = document.getElementById('copyNotice');
+            notice.classList.remove('opacity-0');
+            setTimeout(() => notice.classList.add('opacity-0'), 3000);
+        }
+
+        // Add Comment Logic
+        function addComment() {
+            const nameInput = document.getElementById('guestName');
+            const messageInput = document.getElementById('guestMessage');
+            const list = document.getElementById('commentList');
+
+            if (messageInput.value.trim() === "") {
                 return;
             }
 
-            const newTesti = document.createElement('div');
-            newTesti.className = "bg-white p-6 rounded-xl shadow-sm italic text-gray-700 border-l-4 border-blue-500 animate-pulse";
-            newTesti.innerHTML = `
-                <p>"${message}"</p>
-                <p class="mt-4 not-italic font-bold text-blue-600 text-sm">- ${name}</p>
+            const name = nameInput.value.trim() === "" ? "Guest" : nameInput.value;
+            const initial = name.charAt(0).toUpperCase();
+
+            const newComment = document.createElement('div');
+            newComment.className = "bg-white p-6 rounded-xl shadow-sm border border-gray-100 animate-fade-in";
+            newComment.innerHTML = `
+                <div class="flex items-center mb-2">
+                    <div class="w-10 h-10 bg-gray-100 text-gray-600 rounded-full flex items-center justify-center font-bold mr-3">${initial}</div>
+                    <div>
+                        <div class="font-bold">${name}</div>
+                        <div class="text-sm text-gray-600">${messageInput.value}</div>
+                    </div>
+                </div>
             `;
-            
-            list.appendChild(newTesti);
-            
-            // Reset form
-            document.getElementById('guestName').value = "";
-            document.getElementById('guestMessage').value = "";
-            
-            // Remove animation after 1s
-            setTimeout(() => newTesti.classList.remove('animate-pulse'), 1000);
-            
-            // Success message
-            console.log("Testimoni ditambahkan secara lokal.");
+
+            list.prepend(newComment);
+            nameInput.value = "";
+            messageInput.value = "";
         }
     </script>
+
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+    </style>
 </body>
 </html>
