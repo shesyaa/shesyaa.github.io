@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syayuniques - Fashion & Accessories</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+        .sticky-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="sticky-header shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773117785_5a2f17af.png" 
+                     alt="Logo Syayuniques" 
+                     class="h-12 w-12 object-contain rounded-full border shadow-sm"
+                     onerror="this.src='https://via.placeholder.com/150?text=Logo'">
+                <h1 class="text-xl font-bold text-pink-600 tracking-tight">Syayuniques</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-pink-600 transition">Beranda</a>
+                <a href="#katalog" class="hover:text-pink-600 transition">Katalog</a>
+                <a href="#produk" class="hover:text-pink-600 transition">Produk</a>
+                <a href="#kontak" class="hover:text-pink-600 transition">Kontak</a>
+            </nav>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-gray-600 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner / Hero Section -->
+    <section id="home" class="relative h-[60vh] md:h-[80vh] overflow-hidden">
+        <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773117793_45ca9232.png" 
+             alt="Banner Syayuniques" 
+             class="w-full h-full object-cover"
+             onerror="this.src='https://via.placeholder.com/1920x800?text=Koleksi+Terbaru'">
+        <div class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center text-center px-4">
+            <div class="max-w-2xl text-white">
+                <h2 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg">Tampil Elegan Setiap Hari</h2>
+                <p class="text-lg md:text-xl mb-8 drop-shadow-md">Koleksi Fashion & Aksesoris Premium untuk menunjang gaya hidup Anda.</p>
+                <a href="#katalog" class="bg-pink-600 hover:bg-pink-700 text-white px-8 py-3 rounded-full font-bold transition transform hover:scale-105 inline-block">
+                    Lihat Koleksi
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kategori Produk Section -->
+    <section id="katalog" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold mb-2">Kategori Produk</h3>
+                <div class="w-20 h-1 bg-pink-500 mx-auto"></div>
+                <p class="mt-4 text-gray-600">Pilih kategori fashion favorit Anda</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Aksesoris -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg h-64">
+                    <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773116997_48de6a41.jpg" 
+                         alt="Aksesoris" 
+                         class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+                        <h4 class="text-white text-2xl font-bold">Aksesoris</h4>
+                    </div>
+                </div>
+                <!-- Pakaian -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg h-64">
+                    <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773116983_15de1996.jpg" 
+                         alt="Pakaian" 
+                         class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+                        <h4 class="text-white text-2xl font-bold">Pakaian</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daftar Produk -->
+    <section id="produk" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold mb-2">Produk Unggulan</h3>
+                <div class="w-20 h-1 bg-pink-500 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Emas -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden product-card transition">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773117670_7b32318a.jpg" alt="Emas Batangan" class="w-full h-full object-cover transition duration-300">
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-semibold text-pink-600 uppercase tracking-wider">Aksesoris</span>
+                        <h4 class="text-lg font-bold mt-1">Logam Mulia / Emas</h4>
+                        <p class="text-pink-700 font-bold mt-2">Rp 2.982.000 <span class="text-xs text-gray-500 font-normal">/ gram</span></p>
+                        <button class="mt-4 w-full border border-pink-600 text-pink-600 py-2 rounded-lg hover:bg-pink-600 hover:text-white transition font-medium">Beli Sekarang</button>
+                    </div>
+                </div>
+
+                <!-- Atasan -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden product-card transition">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773116959_f56c4fa9.jpg" alt="Atasan Katun" class="w-full h-full object-cover transition duration-300">
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-semibold text-pink-600 uppercase tracking-wider">Pakaian</span>
+                        <h4 class="text-lg font-bold mt-1">Atasan Katun Premium</h4>
+                        <p class="text-pink-700 font-bold mt-2">Mulai Rp 90.000</p>
+                        <button class="mt-4 w-full border border-pink-600 text-pink-600 py-2 rounded-lg hover:bg-pink-600 hover:text-white transition font-medium">Beli Sekarang</button>
+                    </div>
+                </div>
+
+                <!-- Bawahan -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden product-card transition">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773116936_2f12eadd.jpg" alt="Bawahan Katun" class="w-full h-full object-cover transition duration-300">
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-semibold text-pink-600 uppercase tracking-wider">Pakaian</span>
+                        <h4 class="text-lg font-bold mt-1">Bawahan Rayon Premium</h4>
+                        <p class="text-pink-700 font-bold mt-2">Mulai Rp 80.000</p>
+                        <button class="mt-4 w-full border border-pink-600 text-pink-600 py-2 rounded-lg hover:bg-pink-600 hover:text-white transition font-medium">Beli Sekarang</button>
+                    </div>
+                </div>
+
+                <!-- Dress -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden product-card transition">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://simangu.smksalirsyad-hgl.sch.id/apimangu/uploads/siswa/232410056/1773116781_de1eeebb.jpg" alt="Dress Premium" class="w-full h-full object-cover transition duration-300">
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs font-semibold text-pink-600 uppercase tracking-wider">Pakaian</span>
+                        <h4 class="text-lg font-bold mt-1">Dress Katun Exclusive</h4>
+                        <p class="text-pink-700 font-bold mt-2">Mulai Rp 100.000</p>
+                        <button class="mt-4 w-full border border-pink-600 text-pink-600 py-2 rounded-lg hover:bg-pink-600 hover:text-white transition font-medium">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak" class="bg-gray-900 text-gray-300 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <!-- Branding -->
+                <div>
+                    <h4 class="text-white text-2xl font-bold mb-4">Syayuniques</h4>
+                    <p class="mb-4">Menyediakan produk fashion dan aksesoris berkualitas tinggi untuk gaya yang unik dan elegan.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-pink-500 text-xl transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-pink-500 text-xl transition"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-pink-500 text-xl transition"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Kontak -->
+                <div>
+                    <h4 class="text-white text-lg font-bold mb-4 italic">Kontak Kami</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1.5 mr-3 text-pink-500"></i>
+                            <span>Jl. Insan Mulya No. 32, Jakarta Selatan</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-pink-500"></i>
+                            <a href="mailto:zaraayunda5@gmail.com" class="hover:text-pink-500">zaraayunda5@gmail.com</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-user mr-3 text-pink-500"></i>
+                            <span>Pemilik: Shesya Ayunda Azarah</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Link Cepat -->
+                <div>
+                    <h4 class="text-white text-lg font-bold mb-4 italic">Tautan</h4>
+                    <ul class="space-y-2">
+                        <li><a href="https://shesyaa.github.io/" target="_blank" class="hover:text-pink-500 transition">Kunjungi Website Portofolio</a></li>
+                        <li><a href="#home" class="hover:text-pink-500 transition">Beranda</a></li>
+                        <li><a href="#katalog" class="hover:text-pink-500 transition">Kategori</a></li>
+                        <li><a href="#produk" class="hover:text-pink-500 transition">Produk</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-sm">
+                <p>&copy; 2024 Syayuniques. All rights reserved. Created by <a href="https://shesyaa.github.io/" class="text-pink-500 font-bold">Shesya Ayunda</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menu Toggle untuk mobile
+        const btn = document.getElementById('menu-btn');
+        // Implementasi sederhana nav menu (opsional jika ingin nav mobile fungsional)
+        btn.addEventListener('click', () => {
+            // Logika dropdown bisa ditambahkan di sini
+            console.log('Menu diklik');
+        });
+    </script>
+</body>
+</html>
